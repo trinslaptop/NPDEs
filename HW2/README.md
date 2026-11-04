@@ -1,8 +1,3 @@
-<script>MathJax = {tex: {inlineMath: {'[+]': [['$', '$']]}}};</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>
-<!-- <style>h1,h2,h3,h4,h5,h6,p {font-size: 80%;} blockquote {font-size: 70%;}</style> -->
-<!--Render at 90%-->
-
 # Numerical PDEs Homework #2
 Trin Wasinger | 2026-11-03
 
