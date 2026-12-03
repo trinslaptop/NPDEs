@@ -34,7 +34,7 @@ Finally, simplify to find $M_t = 0$ showing mass is conserved as expected.
 
 ### 2.
 
-From $\phi^{n+1} - \phi^{**}=\Delta t \beta^{n+1}\sqrt{F(\phi^{**})}$, sum over all points to get:
+From $\phi^{n+1} - \phi^{**}=\Delta t \beta^{n+1}\sqrt{F(\phi^{* *})}$, sum over all points to get:
 
 $$\sum_{i,j} \phi_{ij}^{n+1} - \sum_{i,j} \phi_{i,j}^{**}=\Delta t \beta^{n+1} \sum_{i,j} \sqrt{F(\phi_{ij}^{**})}$$
 
