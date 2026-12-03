@@ -42,7 +42,7 @@ Assuming conserved mass, the initial quantity will equal that at the next step, 
 
 $$\sum_{i,j} \phi_{ij}^{0} = \sum_{i,j} \phi_{i,j}^{**} + \Delta t \beta^{n+1} \sum_{i,j} \sqrt{F(\phi_{ij}^{* *})}$$
 
-Finally, solve to find $\beta^{n+1} = \frac{1}{\Delta t}\frac{\sum_{i,j} \phi_{ij}^0 - \phi_{ij}^{**}}{\sum_{i,j} \sqrt{F(\phi_{ij}^{**})}}$ as expected.
+Finally, solve to find $\beta^{n+1} = \frac{1}{\Delta t}\frac{\sum_{i,j} \phi_{ij}^0 - \phi_{ij}^{**}}{\sum_{i,j} \sqrt{F(\phi_{ij}^{* *})}}$ as expected.
 
 ### 3.
 
