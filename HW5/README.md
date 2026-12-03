@@ -28,6 +28,7 @@ With $\frac{d}{dt} \int \phi\ dxdy = \int \phi_t\ dxdy = M_t$, where $M$ is the 
 $$M_t = \epsilon^2\int \nabla^2\phi\ dxdy - \int F'(\phi)\ dxdy + \beta(t)\int \sqrt{F(\phi)}\ dxdy$$
 
 Using the divergence theorem, $\int \nabla^2\phi\ dxdy = \int \nabla \phi \cdot \vec n\ ds$. With the given zero boundaries, this first integral thus becomes zero. Next, substitute in $\beta(t)$ to yield:
+
 $$M_t = - \int F'(\phi)\ dxdy + \frac{\int F'(\phi)\ dxdy}{\int \sqrt{F(\phi)}\ dxdy} \int \sqrt{F(\phi)}\ dxdy$$
 
 Finally, simplify to find $M_t = 0$ showing mass is conserved as expected.
