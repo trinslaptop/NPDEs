@@ -58,7 +58,7 @@ With my modified code (using the same function as Problem #1, but now with `solv
 
 
 
-# Problem #3
+## Problem #3
 For this problem, I chose to make animated graphs of my models working. While not that complicated or math-y, I think they are *very* cool to watch. One thing of interest that I observed is that the conservative model seems to lag behind the original and evolve slightly slower. Additionally, looking at the animations distinctly shows the the rapid initial coarsening then much slower dynamics discussed in the question.
 
 Animations: [allen-cahn.mp4](./allen-cahn.mp4), [conservative-allen-cahn.mp4](./conservative-allen-cahn.mp4)<br>
